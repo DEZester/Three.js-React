@@ -18,6 +18,11 @@
     "three": "^0.159.0",
     "web-vitals": "^2.1.4"
   },
+  "overrides": {
+    "webpack-dev-middleware": "^7.4.6",
+    "websocket-driver": "^0.8.3",
+    "cross-spawn": "^7.0.6"
+  },
   "scripts": {
     "start": "react-scripts start",
     "build": "react-scripts build",
